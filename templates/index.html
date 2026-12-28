@@ -3,12 +3,21 @@
 
 {% block title %}Interiority | Home{% endblock %}
 
+{% block extra_css %}
+<style>
+    .banner-top1 {
+        background: url("{% static 'w3layout/images/banner1.jpg' %}") no-repeat center / cover;
+        min-height: 460px;
+    }
+</style>
+{% endblock %}
+
 {% block content %}
     <!-- main-slider -->
     <section class="w3l-main-slider banner-slider position-relative" id="home">
         <div class="owl-one">
             <div class="item">
-                <div class="slider-info banner-view banner-top1" style="background: url('{% static 'w3layout/images/banner1.jpg' %}') no-repeat center / cover; min-height: 460px;">
+                <div class="slider-info banner-view banner-top1">
                     <div class="container">
                         <div class="banner-info header-hero-19">
                             <h3 class="title-hero-19">We Create Spaces For Better Living.</h3>
@@ -37,7 +46,7 @@
                             </div>
                             <h4><a href="{% url 'services' %}" class="title-head mb-3">Perfect Planning</a></h4>
                             <p class="text-para mb-4">Lorem ipsum dolor sit amet, elit. Id ab commodi magnam.</p>
-                            <a href="{% url 'about' %}" class="read-morew3">Read More <i class="fas fa-arrow-right ms-2"></i></a>
+                            <a href="{% url 'services' %}" class="read-morew3">Read More <i class="fas fa-arrow-right ms-2"></i></a>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6 mt-lg-5 mt-4">
@@ -47,7 +56,7 @@
                             </div>
                             <h4><a href="{% url 'services' %}" class="title-head mb-3">Professional Design</a></h4>
                             <p class="text-para mb-4">Lorem ipsum dolor sit amet, elit. Id ab commodi magnam.</p>
-                            <a href="{% url 'about' %}" class="read-morew3">Read More <i class="fas fa-arrow-right ms-2"></i></a>
+                            <a href="{% url 'services' %}" class="read-morew3">Read More <i class="fas fa-arrow-right ms-2"></i></a>
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-6 mt-lg-5 mt-4">
@@ -57,23 +66,23 @@
                             </div>
                             <h4><a href="{% url 'services' %}" class="title-head mb-3">Furniture Design</a></h4>
                             <p class="text-para mb-4">Lorem ipsum dolor sit amet, elit. Id ab commodi magnam.</p>
-                            <a href="{% url 'about' %}" class="read-morew3">Read More <i class="fas fa-arrow-right ms-2"></i></a>
+                            <a href="{% url 'services' %}" class="read-morew3">Read More <i class="fas fa-arrow-right ms-2"></i></a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!--//features-section -->
+    <!-- //features-section -->
 
-    <!--/w3-grids-->
+    <!-- w3-grids -->
     <section class="w3l-passion-mid-sec w3l-bg-grey py-5">
         <div class="container py-md-5 py-3">
             <div class="row w3l-passion-mid-grids">
                 <div class="col-lg-6 passion-grid-item-info pe-lg-5 mb-lg-0 mb-5">
                     <h6 class="title-subhny">Why Us</h6>
                     <h3 class="title-w3l mb-4">We Offer You Professional Interior Design</h3>
-                    <p class="mt-3 pe-lg-5">Lorem ipsum viverra feugiat. Pellen tesque libero ut justo, ultrices in ligula. Semper at tempufddfel.Lorem ipsum dolor sit, amet consectetur elit. Earum mollitia cum ex ipsam autem!earum sequi amet.</p>
+                    <p class="mt-3 pe-lg-5">Lorem ipsum viverra feugiat. Pellentesque libero ut justo, ultrices in ligula. Semper at tempufddfel. Lorem ipsum dolor sit, amet consectetur elit. Earum mollitia cum ex ipsam autem! Earum sequi amet.</p>
                     <div class="w3banner-content-btns">
                         <a href="{% url 'about' %}" class="btn-style btn btn-primary mt-4">Read More</a>
                     </div>
@@ -81,20 +90,20 @@
                 <div class="col-lg-6 passion-grid-item-info">
                     <div class="row">
                         <div class="col-6 passion-grid-item-info">
-                            <img src="{% static 'w3layout/images/ab1.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/ab1.jpg' %}" alt="Interior design planning" class="img-fluid radius-image">
                         </div>
                         <div class="col-6 passion-grid-item-info mt-lg-4">
-                            <img src="{% static 'w3layout/images/g2.jpg' %}" alt="" class="img-fluid radius-image">
-                            <img src="{% static 'w3layout/images/g3.jpg' %}" alt="" class="img-fluid radius-image mt-3">
+                            <img src="{% static 'w3layout/images/g2.jpg' %}" alt="Modern living room" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g3.jpg' %}" alt="Contemporary space" class="img-fluid radius-image mt-3">
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!--//w3-grids-->
+    <!-- //w3-grids -->
 
-    <!--/w3l-Do-->
+    <!-- w3l-Do -->
     <section class="w3l-blog w3l-capability" id="what">
         <div class="blog py-5">
             <div class="container py-lg-5 py-md-4 py-2">
@@ -107,8 +116,8 @@
                     <div class="col-lg-3 col-6 item mt-5">
                         <div class="card">
                             <div class="card-header p-0 position-relative">
-                                <a href="{% url 'about' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab1.jpg' %}" alt="Card image cap">
+                                <a href="{% url 'services' %}" class="zoom d-block">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab1.jpg' %}" alt="Perfect planning">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -121,7 +130,7 @@
                         <div class="card">
                             <div class="card-header p-0 position-relative">
                                 <a href="{% url 'services' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab2.jpg' %}" alt="Card image cap">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab2.jpg' %}" alt="Perfect design">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -134,7 +143,7 @@
                         <div class="card">
                             <div class="card-header p-0 position-relative">
                                 <a href="{% url 'services' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab3.jpg' %}" alt="Card image cap">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab3.jpg' %}" alt="Best interior">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -147,7 +156,7 @@
                         <div class="card">
                             <div class="card-header p-0 position-relative">
                                 <a href="{% url 'services' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab4.jpg' %}" alt="Card image cap">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/ab4.jpg' %}" alt="Furniture design">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -159,9 +168,9 @@
             </div>
         </div>
     </section>
-    <!--//w3l-Do-->
+    <!-- //w3l-Do -->
 
-    <!--/Gallery-Section-->
+    <!-- Gallery-Section -->
     <section class="w3l-gallery" id="gallery">
         <div class="destionation-innf py-5">
             <div class="container py-lg-5 py-md-4 py-2 HomePageGallery">
@@ -169,11 +178,10 @@
                     <h6 class="title-subhny">Our Gallery</h6>
                     <h3 class="title-w3l mb-2 text-center">Latest Projects</h3>
                 </div>
-                <!--/grids-grids-->
                 <div class="row gallery_agile">
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g1.jpg' %}">
-                            <img src="{% static 'w3layout/images/g1.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g1.jpg' %}" alt="Gallery project 1" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -183,7 +191,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g2.jpg' %}">
-                            <img src="{% static 'w3layout/images/g2.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g2.jpg' %}" alt="Gallery project 2" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -193,7 +201,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g3.jpg' %}">
-                            <img src="{% static 'w3layout/images/g3.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g3.jpg' %}" alt="Gallery project 3" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -203,7 +211,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g4.jpg' %}">
-                            <img src="{% static 'w3layout/images/g4.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g4.jpg' %}" alt="Gallery project 4" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -213,7 +221,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g5.jpg' %}">
-                            <img src="{% static 'w3layout/images/g5.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g5.jpg' %}" alt="Gallery project 5" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -223,7 +231,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g6.jpg' %}">
-                            <img src="{% static 'w3layout/images/g6.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g6.jpg' %}" alt="Gallery project 6" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -233,7 +241,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g7.jpg' %}">
-                            <img src="{% static 'w3layout/images/g7.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g7.jpg' %}" alt="Gallery project 7" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -243,7 +251,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g8.jpg' %}">
-                            <img src="{% static 'w3layout/images/g8.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g8.jpg' %}" alt="Gallery project 8" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -253,7 +261,7 @@
                     </div>
                     <div class="col-lg-4 col-6 w3_agile_portfolio_grid mt-4">
                         <a href="{% static 'w3layout/images/g9.jpg' %}">
-                            <img src="{% static 'w3layout/images/g9.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/g9.jpg' %}" alt="Gallery project 9" class="img-fluid radius-image">
                             <div class="w3layouts_news_grid_pos">
                                 <div class="wthree_text">
                                     <h3><i class="fas fa-search"></i></h3>
@@ -262,20 +270,19 @@
                         </a>
                     </div>
                 </div>
-                <!--//rids-grids-->
             </div>
         </div>
     </section>
-    <!--//Gallery-Section-->
+    <!-- //Gallery-Section -->
 
-    <!--/w3-stats-->
+    <!-- w3-stats -->
     <section class="w3l-stats-section py-5" id="stats">
         <div class="container py-md-5">
             <div class="row w3l-passion-mid-grids">
                 <div class="col-lg-6 passion-grid-item-info pe-lg-5 mb-lg-0 mb-5">
-                    <h6 class="title-subhny">Uniqueue Designs</h6>
+                    <h6 class="title-subhny">Unique Designs</h6>
                     <h3 class="title-w3l mb-4">Creating Your Future With Affection</h3>
-                    <p class="mt-3 pe-lg-5">Lorem ipsum viverra feugiat. Pellen tesque libero ut justo, ultrices in ligula. Semper at tempufddfel.Lorem ipsum dolor sit, amet consectetur elit. Earum mollitia cum ex ipsam autem!earum sequi amet.</p>
+                    <p class="mt-3 pe-lg-5">Lorem ipsum viverra feugiat. Pellentesque libero ut justo, ultrices in ligula. Semper at tempufddfel. Lorem ipsum dolor sit, amet consectetur elit. Earum mollitia cum ex ipsam autem! Earum sequi amet.</p>
                     <div class="w3l-stats-inner-inf mt-5">
                         <div class="row stats-con">
                             <div class="col-6 stats_info counter_grid">
@@ -307,41 +314,41 @@
                 <div class="col-lg-6 passion-grid-item-info mt-lg-0 mt-4">
                     <div class="row">
                         <div class="col-6 passion-grid-item-info">
-                            <img src="{% static 'w3layout/images/ab3.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/ab3.jpg' %}" alt="Interior studio showcase" class="img-fluid radius-image">
                         </div>
                         <div class="col-6 passion-grid-item-info">
-                            <img src="{% static 'w3layout/images/ab4.jpg' %}" alt="" class="img-fluid radius-image">
+                            <img src="{% static 'w3layout/images/ab4.jpg' %}" alt="Custom furniture setup" class="img-fluid radius-image">
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!--//w3-stats-->
+    <!-- //w3-stats -->
 
-    <!--/testimonials-->
+    <!-- testimonials -->
     <section class="w3l-clients py-5" id="testimonials">
         <div class="container pt-4">
             <div class="w3-testimonial-grids align-items-center pb-5">
                 <div class="w3-testimonial-content-top">
                     <h6 class="title-subhny">Testimonial</h6>
-                    <h3 class="title-w3l two mb-4">See What Are The Clients Saying About us</h3>
+                    <h3 class="title-w3l two mb-4">See What Are The Clients Saying About Us</h3>
                     <div class="owl-theme mb-4 row">
-                        <div class="item">
+                        <div class="col-12 item">
                             <div class="testimonial-content">
                                 <div class="testimonial">
                                     <blockquote>
                                         <q><i class="fas fa-quote-left me-2"></i>
                                             Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit beatae
                                             laudantium voluptate rem ullam dolore nisi voluptatibus esse quasi, doloribus tempora.
-                                            Dolores molestias adipisci dolor sit amet! by the Desire to achieve Success.</q>
+                                            Dolores molestias adipisci dolor sit amet! By the desire to achieve success.</q>
                                     </blockquote>
                                     <div class="testi-des">
                                         <div class="test-img">
-                                            <img src="{% static 'w3layout/images/truestate-c1.jpg' %}" class="img-fluid" alt="client-img">
+                                            <img src="{% static 'w3layout/images/truestate-c1.jpg' %}" class="img-fluid" alt="John Wilson">
                                         </div>
                                         <div class="peopl align-self">
-                                            <h3>John wilson</h3>
+                                            <h3>John Wilson</h3>
                                             <p class="indentity">City Name</p>
                                         </div>
                                     </div>
@@ -355,7 +362,7 @@
     </section>
     <!-- //testimonials -->
 
-    <!--/w3l-blog-->
+    <!-- w3l-blog -->
     <section class="w3l-blog">
         <div class="blog py-5" id="Newsblog">
             <div class="container py-lg-5 py-md-4 py-2">
@@ -369,7 +376,7 @@
                         <div class="card">
                             <div class="card-header p-0 position-relative">
                                 <a href="{% url 'services' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/g1.jpg' %}" alt="Card image cap">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/g1.jpg' %}" alt="Article 1">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -392,7 +399,7 @@
                         <div class="card">
                             <div class="card-header p-0 position-relative">
                                 <a href="{% url 'services' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/g2.jpg' %}" alt="Card image cap">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/g2.jpg' %}" alt="Article 2">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -415,7 +422,7 @@
                         <div class="card">
                             <div class="card-header p-0 position-relative">
                                 <a href="{% url 'services' %}" class="zoom d-block">
-                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/g3.jpg' %}" alt="Card image cap">
+                                    <img class="card-img-bottom d-block" src="{% static 'w3layout/images/g3.jpg' %}" alt="Article 3">
                                 </a>
                             </div>
                             <div class="card-body blog-details">
@@ -429,7 +436,7 @@
                                         <li class="text-end"><i class="far fa-calendar-alt"></i> 18.01.2022</li>
                                     </ul>
                                 </div>
-                                <h4><a href="{% url 'services' %}" class="blog-desc">How Architects Design for Less Lonely Living.</a></h4>
+                                <h4><a href="{% url 'services' %}" class="blog-desc">Smart Lighting Ideas for Cozy Interiors.</a></h4>
                             </div>
                         </div>
                     </div>
@@ -437,5 +444,5 @@
             </div>
         </div>
     </section>
-    <!--//w3l-blog-->
+    <!-- //w3l-blog -->
 {% endblock %}
